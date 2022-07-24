@@ -7,8 +7,8 @@
 # **Code**
 
 
-
-`    ICommand buttonCommand { get; set; }
+`
+    ICommand buttonCommand { get; set; }
 
     buttonCommand  = new ICommand(onClick);
 
